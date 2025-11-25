@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    display: flex;
+    background-image: url(21edd5d1c79b17627573ef3fc9e00867.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Sidebar */
+#sidebar {
+    width: 250px;
+    height: 100vh;
+    background: transparent;
+    backdrop-filter: 60px;
+    padding: 20px;
+    color: white;
+    transition: 0.3s;
+    position: fixed;
+    overflow-y: auto;
+}
+
+/* Profile Section */
+.profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid pink;
+}
+
+.profile h3 {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.profile p {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* Menu List */
+#menuList {
+    list-style: none;
+}
+
+#menuList li {
+    margin: 15px 0;
+}
+
+#menuList li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 12px;
+    display: block;
+    border-radius: 5px;
+}
+
+/* Active Page Highlight */
+#menuList li a.active,
+#menuList li a:hover {
+    background: pink;
+}
+
+/* Main Content */
+#content {
+    margin-left: 250px;
+    padding: 20px;
+    transition: 0.3s;
+    width: 100%;
+}
+
+#toggleBtn {
+    font-size: 24px;
+    background: pink;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#toggleBtn:hover {
+    background: pink;
+}
+
+/* Closed Sidebar */
+#sidebar.closed {
+    width: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+#content.expanded {
+    margin-left: 0;
+}
